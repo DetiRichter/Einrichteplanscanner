@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: ZIP auspacken
-        run: unzip -o projekt.zip
+        run: unzip -o projekt*.zip
       - name: Settings reparieren
         run: |
           cat > settings.gradle <<'EOF'
